@@ -1,0 +1,32 @@
+# Secrets & local config
+.env
+.env.*
+!.env.example
+*.local
+android/key.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.key
+*.pem
+
+# Flutter / Dart build & cache
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+*.apk
+*.aab
+*.ipa
+*.appxsym
+
+# Android / IDE / Editor
+android/local.properties
+**/.gradle/
+android/captures/
+android/**/GeneratedPluginRegistrant.java
+.idea/
+*.iml
+*.DS_Store
